@@ -1,0 +1,27 @@
+# Ignore virtualenvs and python artifacts
+.venv/
+.venv-*
+venv/
+.env/
+
+# Ignore local output and zip files
+output/
+*.zip
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+
+# Ignore node_modules (if present)
+node_modules/
+
+# Ignore large binary files
+*.xls
+*.xlsx
+*.pdf
+
+# Keep source files
+!index.html
+!script.js
+!style.css
+!README.md

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attendance Splitter (Client-side)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Attendance Excel Splitter</h1>
+    <p>Upload an .xls/.xlsx file and split it by EmployeeID or Name. Preview per-employee A4 layout in the browser.</p>
+
+    <div class="controls">
+      <input type="file" id="fileInput" accept=".xlsx,.xls" />
+      <select id="sheetSelect" style="display:none"></select>
+      <!-- split-by selector removed; preview-only UI -->
+    </div>
+
+    <div class="preview-controls">
+      <label for="employeeSelect">Preview Employee:</label>
+      <select id="employeeSelect" disabled><option>(upload file first)</option></select>
+  <button id="printBtn" disabled>Print Preview</button>
+    </div>
+
+    <div id="preview" class="preview"></div>
+
+    <div id="messages"></div>
+
+    <footer>Uses SheetJS (xlsx) in the browser.</footer>
+  </div>
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
